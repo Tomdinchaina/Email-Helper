@@ -1,0 +1,3 @@
+Email Helper is an open-source email helper tool designed to simplify inbox management by allowing users to easily save, organize, and delete emails. Built with python using IMAP, SQLite, and email parsing libraries, 
+it connects securely to your mailbox and processes messages efficiently. The tool provides options to store email metadata locally, remove unwanted messages in bulk, or filter and delete older emails based on time rules.
+It is lightweight, customizable, and intended for users who want more control over their inbox without relying on heavy email clients. This project is ideal for learning IMAP automation and building practical email utilities.
